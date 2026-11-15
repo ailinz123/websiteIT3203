@@ -43,93 +43,75 @@
 
 <form id="quiz-form">
 
-<fieldset class="quiz-question">
-    <legend>1. What does HTTP stand for?</legend>
-    <label for="q1">Your answer:</label>
-    <input type="text" id="q1" name="q1" autocomplete="off">
-</fieldset>
+<form id="quiz-form">
+      <fieldset class="quiz-question">
+        <legend>1. What does HTTP stand for? (Fill in the blank)</legend>
+        <label for="q1">Your answer:</label>
+        <input type="text" id="q1" name="q1" autocomplete="off">
+      </fieldset>
 
-<fieldset class="quiz-question">
-    <legend>2. Which transport protocol does HTTP/3 use?</legend>
-    <label for="q2">Your answer:</label>
-    <input type="text" id="q2" name="q2" autocomplete="off">
-</fieldset>
+      <fieldset class="quiz-question">
+        <legend>2. Which transport protocol does HTTP/3 use? (Fill in the blank)</legend>
+        <label for="q2">Your answer:</label>
+        <input type="text" id="q2" name="q2" autocomplete="off">
+      </fieldset>
 
-<fieldset class="quiz-question">
-    <legend>
-        3. Which HTTP method is commonly used to retrieve a resource?
-    </legend>
-    <label>
-        <input type="radio" name="q3" value="POST">
-        POST
-    </label>
-    <label>
-        <input type="radio" name="q3" value="GET">
-        GET
-    </label>
-    <label>
-        <input type="radio" name="q3" value="PUT">
-        PUT
-    </label>
-</fieldset>
+      <fieldset class="quiz-question">
+        <legend>3. Which HTTP method is commonly used to retrieve a resource?</legend>
+        <label><input type="radio" name="q3" value="POST"> POST</label>
+        <label><input type="radio" name="q3" value="GET"> GET</label>
+        <label><input type="radio" name="q3" value="PUT"> PUT</label>
+      </fieldset>
 
-<fieldset class="quiz-question">
-    <legend>
-        4. Which status code means Not Found?
-    </legend>
-    <label>
-        <input type="radio" name="q4" value="200">
-        200
-    </label>
-    <label>
-        <input type="radio" name="q4" value="404">
-        404
-    </label>
-    <label>
-        <input type="radio" name="q4" value="500">
-        500
-    </label>
-</fieldset>
+      <fieldset class="quiz-question">
+        <legend>4. Which status code means Not Found?</legend>
+        <label><input type="radio" name="q4" value="200"> 200</label>
+        <label><input type="radio" name="q4" value="404"> 404</label>
+        <label><input type="radio" name="q4" value="500"> 500</label>
+      </fieldset>
 
-<fieldset class="quiz-question">
-    <legend>
-        5. What does it mean that HTTP is stateless?
-    </legend>
-    <label>
-        <input type="radio" name="q5" value="independent">
-        Each request is independent.
-    </label>
-    <label>
-        <input type="radio" name="q5" value="stored">
-        Every request is stored permanently.
-    </label>
-    <label>
-        <input type="radio" name="q5" value="enrcypted">
-        Every request is encrypted.
-    </label>
-</fieldset>
+      <fieldset class="quiz-question">
+        <legend>5. What does it mean that HTTP is stateless?</legend>
+        <label><input type="radio" name="q5" value="independent"> Each request is independent.</label>
+        <label><input type="radio" name="q5" value="stored"> Every request is stored permanently.</label>
+        <label><input type="radio" name="q5" value="encrypted"> Every request is encrypted.</label>
+      </fieldset>
 
-<fieldset class="quiz-question">
-    <legend>
-        6. Which are features of HTTP/2?(Select all correct answer)
-    </legend>
-    <label>
-        <input type="radio" name="q6" value="framing">
-        Binary framing
-    </label>
-    <label>
-        <input type="radio" name="q6" value="multiplexing">
-        Multiplexing
-    </label>
-    <label>
-        <input type="radio" name="q6" value="compression">
-        Header compression
-    </label>
-    <label>
-        <input type="radio" name="q6" value="quic">
-        QUIC over UDP
-    </label>
-</fieldset>
+      <fieldset class="quiz-question">
+        <legend>6. Which improvement is associated with HTTP/1.1?</legend>
+        <label><input type="radio" name="q6" value="persistent"> Persistent connections</label>
+        <label><input type="radio" name="q6" value="quic"> QUIC transport</label>
+        <label><input type="radio" name="q6" value="binary"> Binary framing</label>
+      </fieldset>
+
+      <fieldset class="quiz-question">
+        <legend>7. Which feature allows multiple HTTP/2 streams to share a connection?</legend>
+        <label><input type="radio" name="q7" value="cookies"> Cookies</label>
+        <label><input type="radio" name="q7" value="multiplexing"> Multiplexing</label>
+        <label><input type="radio" name="q7" value="redirect"> Redirection</label>
+      </fieldset>
+
+      <fieldset class="quiz-question">
+        <legend>8. Which technology protects HTTPS communication?</legend>
+        <label><input type="radio" name="q8" value="HTML"> HTML</label>
+        <label><input type="radio" name="q8" value="TLS"> TLS</label>
+        <label><input type="radio" name="q8" value="CSS"> CSS</label>
+      </fieldset>
+
+      <fieldset class="quiz-question">
+        <legend>9. QUIC, which is used by HTTP/3, runs over which protocol?</legend>
+        <label><input type="radio" name="q9" value="TCP"> TCP</label>
+        <label><input type="radio" name="q9" value="UDP"> UDP</label>
+        <label><input type="radio" name="q9" value="FTP"> FTP</label>
+      </fieldset>
+
+      <fieldset class="quiz-question">
+        <legend>10. Which are features of HTTP/2? (Select all correct answers)</legend>
+        <label><input type="checkbox" name="q10" value="framing"> Binary framing</label>
+        <label><input type="checkbox" name="q10" value="multiplexing"> Multiplexing</label>
+        <label><input type="checkbox" name="q10" value="compression"> Header compression</label>
+        <label><input type="checkbox" name="q10" value="quic"> QUIC over UDP</label>
+      </fieldset>
 
 
 <div class="quiz-buttons">
