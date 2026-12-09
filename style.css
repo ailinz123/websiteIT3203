@@ -192,3 +192,70 @@ th, td {
 .fail, .incorrect {
   color: #b22222;
 }
+
+/* Mobile screens */
+@media (max-width: 600px) {
+
+  /* Page layout */
+  .container {
+    padding: 0 12px;
+  }
+
+  .hero, .content-section {
+    padding: 15px;
+  }
+
+  h1 {
+    font-size: 26px;
+  }
+
+  /* Navigation menu */
+  .header-inner nav {
+    width: 100%;
+  }
+
+  .nav-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .nav-list a {
+    padding: 12px 6px;
+    font-size: 14px;
+    text-align: center;
+  }
+
+  /* Tables */
+  .table-scroll table {
+    min-width: 520px;
+  }
+
+  /* Quiz form */
+  .quiz-question {
+    padding: 12px;
+  }
+
+  .quiz-question label {
+    padding: 10px 0;
+  }
+
+  .quiz-question input[type="text"] {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  .quiz-buttons button {
+    width: 100%;
+    min-height: 44px;
+    margin-bottom: 10px;
+  }
+}
+
+/* Problems that led to the next HTTP version */
+.version-transition {
+  color: #666;
+  font-style: italic;
+  border-left: 3px solid #ccc;
+  padding-left: 12px;
+  margin: 15px 0 25px;
+}

@@ -46,21 +46,42 @@
           <p>The earliest HTTP was designed to retrieve simple hypertext documents.
             It used basic GET requests and returned very little extra information.</p>
         </article>
+        <p class="version-transition">
+            LLimitation: HTTP/0.9 only supported simple document retrieval,
+            without headers or status codes.
+        </p>
+
         <article class="version">
           <h3>2. HTTP/1.0 - Richer Messages</h3>
           <p>HTTP/1.0 introduced headers, status codes, and support for different content types.
             Communication became more informative, although connections were still inefficient.</p>
         </article>
+        <p class="version-transition">
+          Limitation: HTTP/1.0 usually required a new TCP connection
+          for each request, adding extra overhead.
+        </p>
+
         <article class="version">
           <h3>3. HTTP/1.1 - Persistent Connections</h3>
           <p>HTTP/1.1 made it possible to reuse connections for multiple requests.
             It also improved support for virtual hosting and caching.</p>
         </article>
+        <p class="version-transition">
+          Limitation: HTTP/1.1 lacked efficient multiplexing,
+          so browsers often needed multiple connections.
+        </p>
+
+
         <article class="version">
           <h3>4. HTTP/2 - Multiplexing</h3>
           <p>HTTP/2 uses binary framing, multiplexing, and header compression.
             Multiple streams can share one TCP connection more efficiently.</p>
         </article>
+        <p class="version-transition">
+          Limitation: HTTP/2 still relied on TCP, where packet loss
+          could delay multiple streams.
+        </p>
+
         <article class="version">
           <h3>5. HTTP/3 - QUIC Transport</h3>
           <p>HTTP/3 uses QUIC over UDP instead of TCP.
